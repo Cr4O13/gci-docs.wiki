@@ -1,5 +1,3 @@
-# GCI Control Configuration
-
 A control configuration represents one single control of the game controller specified.
 
 The configuration can specify:

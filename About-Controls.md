@@ -1,5 +1,3 @@
-# About Controls
-
 For a game controller to be useful, it must provide a set of controls, that can be activated / handled by the user. This activation or handling causes the controller to produce some input signals / events to the connected computer operating system.
 
 Usually these inputs are forwarded by the operating system to running game applications. The game interprets the inputs in a default way or according to rules the user can configure in-game.

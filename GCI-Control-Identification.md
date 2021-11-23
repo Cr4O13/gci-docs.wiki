@@ -1,5 +1,3 @@
-# How To Specify the Control Identification
-
 ## How controls are identified by GCI
 
 When GCI receives an input event from Air Manager, it must identify the control that caused the event. The event message from Air Manager contains the `input` value, but also a `type` value and a `index` value.

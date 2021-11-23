@@ -2,7 +2,7 @@
 
 Game Controller Integration (GCI) is kind of a plugin for [Air Manager](https://www.siminnovations.com/). 
 
-GCI is based on the [game_controller_add](https://siminnovations.com/wiki/index.php?title=Game_controller_add) function introduced to the [Instrument Logic API](https://siminnovations.com/wiki/index.php?title=Air_Manager_Instrument_Logic_API) of Air Manager and Air Player 4.0. This function allows integration of game controllers into Air Manager or Air Player. But it requires some lua scripting, 
+GCI is based on the [game_controller_add](https://siminnovations.com/wiki/index.php?title=Game_controller_add) function introduced to the [Instrument Logic API](https://siminnovations.com/wiki/index.php?title=Air_Manager_Instrument_Logic_API) of Air Manager and Air Player in version 4.0. This function allows integration of game controllers into Air Manager or Air Player. But it requires some lua scripting, 
 
 GCI now makes this functionality accessible to users of Air Manager without scripting.
 

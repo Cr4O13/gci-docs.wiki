@@ -31,9 +31,9 @@ On this Wiki you can find the documentation for `GCI`.
 - [[ Attributes | GCI Configuration Attributes ]]
 - [[ Global Structure | GCI Configuration Structure ]]
 - [[ About Controllers | About Controllers ]]
-- [[ Controller Configuration | GCI Controller Configuration ]]
+- [[ Controller Specification | GCI Controller Specification ]]
 - [[ About Controls | About Controls ]]
-- [[ Control Configuration | GCI Control Configuration ]]
+- [[ Control Specification| GCI Control Specification ]]
 
 
 

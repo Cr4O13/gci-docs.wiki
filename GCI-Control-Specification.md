@@ -1,4 +1,4 @@
-A control configuration represents one single control of the game controller specified.
+A control specification represents one single control in the enclosing game controller specification.
 
 The configuration can specify:
 - the control `identification`,

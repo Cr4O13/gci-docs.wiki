@@ -16,6 +16,8 @@ The [[ Subtype | GCI Subtypes ]] is only required for some 'unusual' controls.
 
 ## Notation
 
+NOTE: Only the object style notation is available for control specifications.
+
 ~~~~
   { <attributes>,
     “id”: <id-specification>,

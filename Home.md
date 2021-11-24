@@ -30,7 +30,8 @@ On this Wiki you can find the documentation for `GCI`.
 - [[ General Notes | GCI Configuration Notes ]]
 - [[ Attributes | GCI Configuration Attributes ]]
 - [[ Global Structure | GCI Configuration Structure ]]
-- [[ About Controllers | GCI Controller Configuration ]]
+- [[ About Controllers | About Controllers ]]
+- [[ Controller Configuration | GCI Controller Configuration ]]
 - [[ About Controls | About Controls ]]
 - [[ Control Configuration | GCI Control Configuration ]]
 

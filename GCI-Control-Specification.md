@@ -1,4 +1,6 @@
-A control specification represents one single control in the enclosing game controller specification.
+A `control specification` specifies the behaviour of a single [[ control | About Controls ]].
+
+The `control specification` must be contained in the [[ game controller specification | GCI Controller Specification  ]] of the controller of which the control it is a part of.
 
 The configuration can specify:
 - the control `identification`,

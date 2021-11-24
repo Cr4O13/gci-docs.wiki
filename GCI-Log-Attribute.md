@@ -38,6 +38,12 @@ For the runtime model the events are:
 - When a control handles the input value (Info)
 - When no action is specified for the input value (Info)
 
+Logging should only be used during testing. Turn it off during regular use, at least for axis controls, as it might place some stress on logging, which could impact performance.
+
+If all optional logging is disabled, the only message you will see in the log files is something like:
+
+`INFO  SiRunner - Cessna - Skyhawk Classic: GCI: Using Game Controller Integration 4.1.0 (BETA 9)`
+
 ## Log Files
 
 On Windows, the log file(s) for AM/AP are located at:

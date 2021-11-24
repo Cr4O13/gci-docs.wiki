@@ -3,7 +3,7 @@ This sample is a configuration for the Saitek/Logitech Flight Rudder Pedals for 
 ~~~~
 { «controllers»: [ 
     { "name": "Flight Rudder Pedals",
-      "axes": [
+      "axis": [
         { "id": { "index": 0,  "label": "Left Toe Brake" },
           "send": { "on_change": { "event": "AXIS_LEFT_BRAKE_SET", "output": { "scale": 16383 } } }
         },

@@ -13,7 +13,7 @@ Also check that all [[ GCI requirements | GCI Requirements ]] are met, and
 - the [[ specified simulator | GCI Defaults Specification ]] is started when you do integration tests.
 
 After starting the panel, check the [log files](https://github.com/Cr4O13/gci-docs/wiki/GCI-Log-Attribute#log-files) for
-- the start message and
+- the start message `GCI: Using Game Controller Integration <version info>` and
 - that no ERROR messages are present
 
 ## Test your Configurations

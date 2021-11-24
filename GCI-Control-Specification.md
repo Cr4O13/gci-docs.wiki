@@ -30,7 +30,7 @@ NOTE: Only the object style notation is available for control specifications.
 
 ~~~~
   { "ignore": true,
-    "id": { "index": 4, "label": "Lever 2" ], 
+    "id": { "index": 4, "label": "Lever 2" }, 
     "write": { 
       "variable": "GENERAL ENG PROPELLER LEVER POSITION:1", 
       "unit": "Percent", 
@@ -41,6 +41,6 @@ NOTE: Only the object style notation is available for control specifications.
           [  1.000,  0.000 ]
         ]
       }
-    ]
+    }
   }
 ~~~~

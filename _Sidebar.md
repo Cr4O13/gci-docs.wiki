@@ -6,7 +6,7 @@
 ### Specification Guide
 * [[ General Notes | GCI Configuration Notes ]]
 * [[ Attributes | GCI Configuration Attributes ]]
-* [[ Global Structure | GCI Configuration  Structure ]]
+* [[ Global Structure | GCI Configuration Structure ]]
 * [[ Controller | GCI Controller Specification ]]
 * [[ Controller Name | GCI Controller Identification ]]
 * [[ Control | GCI Control Specification ]]

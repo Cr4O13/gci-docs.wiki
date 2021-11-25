@@ -23,6 +23,6 @@
 * [[ Configuration File 'gci.json' | GCI Configuration File ]]
 * [[ Integration Code for 'logic.lua' | GCI Integration API ]]
 
-##3 Versions
+### Versions
 * [[ Home Version | GCI Home Version ]]
 * [[ Lite Version (free) | GCI Lite (free) ]]

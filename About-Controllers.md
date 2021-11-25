@@ -2,9 +2,9 @@ There are many different types and models of game controllers available. From di
 
 ## Supported Controllers
 
-GCI will support any controllers that are recognized by the `game_controller_add` function in the Air Manager API. Air Manager currently has some limitations, what controllers a recognized. The controller must
-- be connected to a PC via USB
-- conform to the HID specification for the game controller class (at least partially)
+GCI will support any controllers that are recognized by the `game_controller_add` function in the Air Manager API. Air Manager currently has some limitations, what controllers are recognized. The controller must
+- be connected to a PC via `USB`
+- conform to the HID specification for the `game controller`-class (at least partially)
 
 ## Configure a Controller 
 

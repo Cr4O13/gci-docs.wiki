@@ -23,8 +23,8 @@ On this Wiki you can find the documentation for `GCI`.
 - [[ Integration Code for 'logic.lua' | GCI Integration API ]]
 
 ## Versions
+- [[ Home Version | GCI Home Version ]]
 - [[ Lite Version (free) | GCI Lite (free) ]]
-- [[ Home Version | GCI Home ]]
 
 # Configuration Guide
 - [[ General Notes | GCI Configuration Notes ]]

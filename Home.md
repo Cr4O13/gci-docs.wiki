@@ -16,6 +16,7 @@ On this Wiki you can find the documentation for `GCI`.
 - [[ Requirements | GCI Requirements ]]
 - [[ Features | GCI Features ]]
 - [[ Usage| GCI Usage ]]
+- [[ Known Issues | GCI Known Issues ]]
 
 ## Components
 - [[ Script File 'gci.lua' | GCI Script File ]]

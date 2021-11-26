@@ -2,7 +2,7 @@
 * [[ Requirements | GCI Requirements ]]
 * [[ Features | GCI Features ]]
 * [[ Usage| GCI Usage ]]
-
+* [[ Known Issues | GCI Known Issues ]]
 ### Specification Guide
 * [[ General Notes | GCI Configuration Notes ]]
 * [[ Attributes | GCI Configuration Attributes ]]
@@ -17,12 +17,10 @@
 * [[ Timed Button | GCI Timed Button Specification ]]
 * [[ Modal Button | GCI Modal Button Specification ]]
 * [[ Switched Axis | GCI Switched Axis Specification ]]
-
 ### Components
 * [[ Script File 'gci.lua' | GCI Script File ]]
 * [[ Configuration File 'gci.json' | GCI Configuration File ]]
 * [[ Integration Code for 'logic.lua' | GCI Integration API ]]
-
 ### Versions
 * [[ Home Version | GCI Home Version ]]
 * [[ Lite Version (free) | GCI Lite (free) ]]

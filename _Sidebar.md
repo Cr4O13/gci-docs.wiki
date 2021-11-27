@@ -17,6 +17,9 @@
 * [[ Timed Button | GCI Timed Button Specification ]]
 * [[ Modal Button | GCI Modal Button Specification ]]
 * [[ Switched Axis | GCI Switched Axis Specification ]]
+* [[ Send Action | GCI Send Action Specification ]]
+* [[ Write Action | GCI Write Action Specification ]]
+* [[ Publish Action | GCI Publish Action Specification ]]
 ### Components
 * [[ Script File 'gci.lua' | GCI Script File ]]
 * [[ Configuration File 'gci.json' | GCI Configuration File ]]

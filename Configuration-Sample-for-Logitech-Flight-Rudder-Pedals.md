@@ -1,7 +1,10 @@
-This sample is a configuration for the Saitek/Logitech Flight Rudder Pedals for MSFS2020
+This is a sample configuration for the Saitek/Logitech Flight Rudder Pedals for MSFS2020.
 
 ~~~~
-{ «controllers»: [ 
+{ "defaults": {
+    "simulator": "fs2020"
+  },
+  "controllers": [ 
     { "name": "Flight Rudder Pedals",
       "axis": [
         { "id": { "index": 0,  "label": "Left Toe Brake" },

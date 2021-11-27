@@ -17,6 +17,7 @@
 * [[ Timed Button | GCI Timed Button Specification ]]
 * [[ Modal Button | GCI Modal Button Specification ]]
 * [[ Switched Axis | GCI Switched Axis Specification ]]
+* [[ Actions | GCI Action Specification ]]
 * [[ Send Action | GCI Send Action Specification ]]
 * [[ Write Action | GCI Write Action Specification ]]
 * [[ Publish Action | GCI Publish Action Specification ]]

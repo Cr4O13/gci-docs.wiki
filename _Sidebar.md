@@ -4,6 +4,7 @@
 * [[ Usage| GCI Usage ]]
 * [[ Known Issues | GCI Known Issues ]]
 ### Specification Guide
+#### Basic Features
 * [[ General Notes | GCI Configuration Notes ]]
 * [[ Attributes | GCI Configuration Attributes ]]
 * [[ Global Structure | GCI Configuration Structure ]]
@@ -13,14 +14,16 @@
 * [[ Control ID | GCI Control Identification ]]
 * [[ Axis | GCI Axis Specification ]]
 * [[ Button | GCI Button Specification ]]
-* [[ Subtype | GCI Subtype Specification ]]
-* [[ Timed Button | GCI Timed Button Specification ]]
-* [[ Modal Button | GCI Modal Button Specification ]]
-* [[ Switched Axis | GCI Switched Axis Specification ]]
 * [[ Actions | GCI Action Specification ]]
 * [[ Send Action | GCI Send Action Specification ]]
 * [[ Write Action | GCI Write Action Specification ]]
+#### Advanced Features
+* [[ Subtypes | GCI Subtype Specification ]]
+* [[ Switched Axis | GCI Switched Axis Specification ]]
+* [[ Timed Button | GCI Timed Button Specification ]]
+* [[ Modal Button | GCI Modal Button Specification ]]
 * [[ Publish Action | GCI Publish Action Specification ]]
+* [[ Include Files | GCI Include Option ]]
 ### Components
 * [[ Script File 'gci.lua' | GCI Script File ]]
 * [[ Configuration File 'gci.json' | GCI Configuration File ]]

@@ -10,7 +10,7 @@ The configuration specifies:
 
 The [[ Controller identification | GCI Controller Identification ]] is required. It is used by Air Manager to identify the controller.
 
-The [[ Axis Control List | GCI Axis Control List ]] and the [[ Button Control List | GCI Button Control List ]] are both optional, but usually you have at least one of them.
+The [[ Axis Control List | GCI Axis Control List ]], the [[ Button Control List | GCI Button Control List ]] and the [[ Include Option | GCI Include Option ]] are all optional, but usually you have at least one of them.
 
 [[ Attributes | GCI Configuration Attributes ]] are optional.
 

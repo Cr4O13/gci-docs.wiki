@@ -6,6 +6,7 @@ The configuration specifies:
   - one list of all axes to be used in Air Manager
   - one list of all buttons to be used in Air Manager
 - some attributes
+- a list of partial configurations files to be included
 
 The [[ Controller identification | GCI Controller Identification ]] is required. It is used by Air Manager to identify the controller.
 
@@ -21,7 +22,8 @@ NOTE: Only the object style notation is available for controller specifications.
     { <attributes>,
       “name”: <controller-name>,
       “axis”: <control-list>,
-      “button”: <control-list>
+      “button”: <control-list>,
+      "include": <file-list>
     }
 ~~~~
 

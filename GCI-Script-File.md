@@ -2,7 +2,7 @@ In the distribution package, there is a Lua file ‘gci.lua’.
 
 The script file is intended to be placed in the ‘lib’ folder of the main panel for an aircraft you wish to have game controller integration. This ensures that it will be included in an export file when exporting the panel. This way you can transfer the panel to another Air Manager instance safely. It is also transferred to an Air Player instance when pushing the panel.
 
-The script provides the necessary “plumbing” code to integrate the connected game controllers. It is provided as platform independent precompiled lua bytecode. Air Manager and Air Player can read this format. For the free Lite version full source code is published on this GitHub repository.
+The script provides the necessary “plumbing” code to integrate the connected game controllers.
 
 ## What is the script doing?
 

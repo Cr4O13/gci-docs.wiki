@@ -6,32 +6,26 @@ Each controller specified must have a unique identification. The identification 
 
 GCI uses a `name` field to specify the identification. This field is required for each controlller to be integrated.
 
-~~~~
+~~~
  “name”: <controller-name>
-~~~~
+~~~
 
-The `controller-name` must corrspond to one of the names in the list of recognized controllers returned by the Air Manager API function `game_controller_list`.
-
-## Example
+The `controller-name` must corrspond to one of the names in the list of recognized controllers. 
+### Example
 
 ~~~~
  “name”: "Flight Rudder Pedals"
 ~~~~
 
-### TIP:
+### Recognized Controller Names are in the Log
 
-Run the following code in a logic.lua script to get the names of the recognized game controllers in the ‘Console’ window.
+On startup GCI logs the names of all recognized controller. Check your logs if you dont know the exact name.
 
-~~~~
-local gc_list = game_controller_list()
-if gc_list then
-  for _, name in pairs(gc_list) do
-    log(name)
-  end
-else
-  log("No game controllers recognized!")
-end
-~~~~
+Example from the log:
+
+~~~
+GCI: Game Controller 'Saitek X52 Pro Flight Control System' recognized.
+~~~
 
 HINT: The `controller-name` normally corresponds to the names displayed in the Windows 'Game Controller' control panel (Run: joy.cpl).
 

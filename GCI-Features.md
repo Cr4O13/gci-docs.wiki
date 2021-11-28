@@ -1,6 +1,7 @@
 GCI currently provides the following features:
 - Generic integration code in a [[ script file | GCI Script File ]].
 - Easy all-in-one [[ configuration file | GCI Configuration File ]], separate from code.
+  - but supports also splitting into different partial files for easier management
 - Panel specific configurations
 - Code and configuration is included in Air Manager panel export/import `.siff` files
 - Code and configuration is `pushed` to Air Player together with panel

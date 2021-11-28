@@ -1,16 +1,16 @@
-In the distribution package, there is a Lua file ‘gci.lua’. 
+In the distribution package, there is a Lua file `gci.lua`. 
 
-The script file is intended to be placed in the ‘lib’ folder of the main panel for an aircraft you wish to have game controller integration. This ensures that it will be included in an export file when exporting the panel. This way you can transfer the panel to another Air Manager instance safely. It is also transferred to an Air Player instance when pushing the panel.
+The script file is intended to be placed in the `lib` folder of the main panel for an aircraft you wish to have game controller integration. This ensures that it will be included in an export file when exporting the panel. This way you can transfer the panel to another Air Manager instance safely. It is also transferred to an Air Player instance when pushing the panel.
 
 The script provides the necessary “plumbing” code to integrate the connected game controllers.
 
 ## What is the script doing?
 
-When calling the API function gci(), the script parses the ‘gci.json’ configuration file and creates the internal model of the configured game controllers and controls (axes and buttons).
+When calling the GCI API function `gci()`, the script parses the `gci.json` configuration file and creates the internal model of the configured game controllers and controls (axes and buttons).
 
-After the model is built, the model receives inputs from connected controllers and the configured action is executed. This continues for each input received until the panel is closed.
+After the model is built, the model receives inputs from connected controllers and the configured actions are executed. This continues for each input received until the panel is closed.
 
-Low level communication with the controllers is done in AM. The Air Manager API provides the `game_controller_add` function to add a callback function which receives the controller inputs. For each configured and connected game controller a separate callback function is registered when the model is created.
+Low level communication with the controllers is done in Air Manager. The Air Manager API provides the `game_controller_add` function to add a callback function which receives the controller inputs. For each configured and connected game controller a separate callback function is registered when the model is created.
 
 This callback function behaves as a dispatcher. It dispatches the received input from AM to the controls handler function.
 

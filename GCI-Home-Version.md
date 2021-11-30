@@ -11,22 +11,23 @@ The GCI version for HOME USE is the full version for licensed users of Air Manag
 ## Features in the HOME version
 Generic integration code in a [[ script file | GCI Script File ]].
 - Panel specific configurations
-  - a single [[ configuration file | GCI Configuration File ]] for each panel
   - separate from code (in resources folder)
-  - text only for editing in any text editor
-  - different notation styles
-  - optional specifications with default settings 
+  - a single required [[ main configuration file | GCI Configuration File ]] for each panel
+  - optional splitting of configuration into separate file with `include` option in main file
+  - text only files for editing in any text editor
+  - different notation styles for advanced users
+  - optional specification fields with default settings 
 - Code and configuration 
   - will be included in Air Manager panel export/import `.siff` files
   - will be `pushed` to Air Player together with panel
 - Controls supported are 
   - true `axis` and `button` controls
-  - 3-state `switched` axis controls (e.g POV/Hat-Switches with 3 different values)
+  - 3-state `switched` axis controls (e.g. POV/Hat-Switches with 3 different values)
   - repeating `timed` buttons with timing parameters
-  - `modal` buttons with two modes, mode changes by holding the button pressed
-- Dead zones and response curves for axis controls
-  - Low and high end dead zone
-  - Center dead zone
+  - `modal` buttons with a second mode selected by holding the button pressed
+- Dead-zones and response curves for axis controls
+  - Low and high end dead-zone
+  - Center dead-zone
   - Linear response
   - User defined nonlinear responses (e.g. hyperbolic, cubic) 
 - Output scaling for axis controls

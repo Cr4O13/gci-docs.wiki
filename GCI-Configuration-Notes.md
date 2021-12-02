@@ -1,8 +1,8 @@
-GCI requires a configuration file, named `gci.json`, in the `resources` folder of a Air Manager panel, that wants to use game controller integration. 
+This WIKI describes how to configure GCI to use game controller inputs in Air Manager.
 
-The [[ configuration file | GCI Configuration File ]] specifies which of all the connected game controllers and controls should be integrated, and what the behaviour of the controls should be.
+To operate properly, GCI requires a configuration file, named `gci.json`, in the `resources` folder of the Air Manager panel
 
-This WIKI describes how to configure the game controllers and controls.
+The [[ configuration file | GCI Configuration File ]] specifies which game controllers and controls should be integrated, and what the behaviour of the controls should be.
 
 ## JSON Syntax
 

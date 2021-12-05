@@ -36,7 +36,7 @@ Both `axis` and `button` subtypes do not use parameters.
 ## Switched Axis
 Some controller manufacturers use otherwise unused axes to provide inputs for 3-state switches. They usually come in the form of multiway hat/pov switches. When the switch is activated it produces an input with `type` = 0 (axis) and `value` = '-1.0' or '+1.0' depending on which direction the hat is moved. When the switch is released the input `value` is '0.0'.
 
-GCI allows to specify different actions for each of the three input values. See the [[ action specification for a switched axis | GCI Switched Axis ]].
+GCI allows to specify different actions for each of the three input values. See the [[ action specification for a switched axis | GCI Switched Axis Specification ]].
 
 The `switched` subtype does not use parameters.
 
@@ -56,7 +56,7 @@ With the `timed` subtype you can specify timed actions. This could be
 * a combination of both
 
 The `delay` and repeating `period` can be specified and the number of repetitions (`calls`) can be limited. 
-The specified action is executed when you hold the button pressed. Additionally a action can be specified for releasing the button. See the [[ action specification for a timed button| GCI Timed Button ]].
+The specified action is executed when you hold the button pressed. Additionally a action can be specified for releasing the button. See the [[ action specification for a timed button| GCI Timed Button Specification ]].
 
 The `delay`, `period` and number of `calls` must be provided as parameters to the subtype. The numeric parameters `delay` and `period` must specify the time in milliseconds. The number of calls must be an integer value or `null` (unlimited).
 
@@ -83,7 +83,7 @@ When `calls` is omitted the the number of calls is not limited. For omitted `per
 
 ## Modal Button
 
-With the `modal` subtype you can specify different actions for 2 modes. The second mode is selected if the button is held pressed for a specified `delay` time. The action for the selecte mode is executed on release of the button. See the [[ action specification for a modal button | GCI Modal Button ]].
+With the `modal` subtype you can specify different actions for 2 modes. The second mode is selected if the button is held pressed for a specified `delay` time. The action for the selecte mode is executed on release of the button. See the [[ action specification for a modal button | GCI Modal Button Specification ]].
 
 The `delay`, must be provided as parameter to the subtype. The numeric parameter `delay` must specify the time in milliseconds the button needs to be hed pressed until mode 2 is selected.
 

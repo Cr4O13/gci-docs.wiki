@@ -1,8 +1,8 @@
 ### Specification Guide
 * [[ General Notes | GCI Configuration Notes ]]
 #### Basic Features
-* [[ Attributes | GCI Configuration Attributes ]]
 * [[ Global Structure | GCI Configuration Structure ]]
+* [[ Attributes | GCI Configuration Attributes ]]
 * [[ Controller | GCI Controller Specification ]]
 * [[ Controller Name | GCI Controller Identification ]]
 * [[ Control | GCI Control Specification ]]

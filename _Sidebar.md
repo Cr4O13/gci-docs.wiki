@@ -1,11 +1,6 @@
-### [[ Home ]]
-* [[ Requirements | GCI Requirements ]]
-* [[ Features | GCI Features ]]
-* [[ Usage| GCI Usage ]]
-* [[ Known Issues | GCI Known Issues ]]
 ### Specification Guide
-#### Basic Features
 * [[ General Notes | GCI Configuration Notes ]]
+#### Basic Features
 * [[ Attributes | GCI Configuration Attributes ]]
 * [[ Global Structure | GCI Configuration Structure ]]
 * [[ Controller | GCI Controller Specification ]]
@@ -31,3 +26,8 @@
 ### Versions
 * [[ Home Version | GCI Home Version ]]
 * [[ Lite Version (free) | GCI Lite (free) ]]
+* [[ Requirements | GCI Requirements ]]
+* [[ Features | GCI Features ]]
+* [[ Usage| GCI Usage ]]
+* [[ Known Issues | GCI Known Issues ]]
+* [[ Home ]]

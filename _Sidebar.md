@@ -12,20 +12,21 @@
 * [[ Actions | GCI Action Specification ]]
 * [[ Send Action | GCI Send Action Specification ]]
 * [[ Write Action | GCI Write Action Specification ]]
+* [[ Output Options | GCI Output Specification ]]
 #### Advanced Features
 * [[ Subtypes | GCI Subtype Specification ]]
 * [[ Switched Axis | GCI Switched Axis Specification ]]
 * [[ Timed Button | GCI Timed Button Specification ]]
 * [[ Modal Button | GCI Modal Button Specification ]]
+* [[ Non-Linear Responses | GCI Non-Linear Output Specifications ]]
 * [[ Publish Action | GCI Publish Action Specification ]]
 * [[ Include Files | GCI Include Option ]]
 ### Components
 * [[ Script File 'gci.lua' | GCI Script File ]]
 * [[ Configuration File 'gci.json' | GCI Configuration File ]]
 * [[ Integration Code for 'logic.lua' | GCI Integration API ]]
-### Versions
-* [[ Home Version | GCI Home Version ]]
-* [[ Lite Version (free) | GCI Lite (free) ]]
+### General Information
+* [[ Product Versions | GCI Versions ]]
 * [[ Requirements | GCI Requirements ]]
 * [[ Features | GCI Features ]]
 * [[ Usage| GCI Usage ]]

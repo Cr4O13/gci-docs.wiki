@@ -96,9 +96,9 @@ When `delay` is omitted a [[ default value | GCI Default Values ]] is used.
 ### Examples
 
 ~~~
-  "subtype": { "name": "timed", "parameters": [ 250 ] }
-  "subtype": { "name": "timed", "parameters": [ ] }
-  "subtype": { "name": "timed" }
-  "subtype": "timed"
+  "subtype": { "name": "modal", "parameters": [ 250 ] }
+  "subtype": { "name": "modal", "parameters": [ ] }
+  "subtype": { "name": "modal" }
+  "subtype": "modal"
 ~~~
 

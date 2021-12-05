@@ -20,4 +20,4 @@ For timing the mode switch, the API function ‘start_timer’ is used. It requi
 
 The value must specify the delay in milliseconds. If the `delay` value is omitted a [[ default value | GCI Default Values ]] is used.
 
-The example above specifies a `delay` of 350 [ms]. If the button is held pressed for more than 350 [ms] GCI will switch the button to `mode2`.
+The example above specifies a `delay` of 350 [ms]. If the button is held pressed for more than 350 [ms] GCI will execute the action with the action arguments specified for the trigger `on_mode2`.
